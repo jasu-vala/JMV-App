@@ -54,7 +54,7 @@ class MainActivity : AppCompatActivity() {
 
     companion object {
         // APNA GOOGLE APPS SCRIPT WEB APP URL YAHAN PASTE KAREIN:
-        private const val SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL"
+        private const val SCRIPT_URL = "https://script.google.com/macros/s/AKfycbysdfQ8WwqirwioYINJNa5R4kFhaUSESKSaZEWSI9GPmWhqU8bP8VOV_Y2Fx2j192nI_A/exec"
     }
 
     private lateinit var binding: ActivityMainBinding
